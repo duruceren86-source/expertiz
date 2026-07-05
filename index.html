@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PRESTİJ OTO EKSPERTİZ</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <div id="introScreen">
+    <div class="intro-box">
+
+        <div class="intro-cat">
+            <i class="fa-solid fa-cat"></i>
+        </div>
+
+        <h1>PRESTİJ</h1>
+        <p>OTO EKSPERTİZ</p>
+
+        <div class="loader"></div>
+
+    </div>
+</div>
+
+<div id="printArea">
+
+<header class="top-bar">
+
+<div class="logo-area">
+    <h1 class="logo-title">
+    <span class="cat-wrapper">
+        <i class="fa-solid fa-cat"></i>
+    </span>
+    PRESTİJ
+</h1>
+<h2>OTO EKSPERTİZ</h2>
+<p>Güveniniz, Yolculuğumuzdur.</p>
+</div>
+
+<div class="car-image">
+<img src="images/car.png">
+</div>
+
+<div class="contact-area">
+<p><i class="fa-solid fa-location-dot"></i> İZMİT/KOCAELİ</p>
+<p><i class="fa-solid fa-phone"></i> 0555 123 45 67</p>
+<p><i class="fa-solid fa-envelope"></i>cxxxxx@gmail.com</p>
+<p><i class="fa-solid fa-globe"></i> www.xxxx.com.tr</p>
+</div>
+
+</header>
+
+<main class="main-container">
+
+<!-- SOL -->
+<section class="vehicle-info">
+
+<h3><i class="fa-solid fa-car"></i> ARAÇ BİLGİLERİ</h3>
+
+<div class="form-grid">
+
+<input id="plaka" type="text" placeholder="PLAKA">
+
+<select id="brand">
+<option value="">MARKA SEÇ</option>
+<option value="RENAULT">RENAULT</option>
+<option value="TOYOTA">TOYOTA</option>
+<option value="VOLKSWAGEN">VOLKSWAGEN</option>
+</select>
+
+<select id="model"><option>MODEL SEÇ</option></select>
+
+<input id="altModel" type="text" placeholder="ALT MODEL">
+
+<select id="yearSelect"><option>ÜRETİM YILI</option></select>
+
+<select>
+<option>BENZİNLİ</option>
+<option>DİZEL</option>
+<option>LPG'Lİ</option>
+<option>BENZİNLİ + LPG'Lİ</option>
+<option>ELEKTRİKLİ</option>
+<option>HİBRİT</option>
+</select>
+
+<select>
+<option>MANUEL</option>
+<option>YARI OTOMATİK</option>
+<option>OTOMATİK</option>
+<option>YOK (ELEKTRİKLİ)</option>
+</select>
+
+<select>
+<option>[1-1000] CC</option>
+<option>[1001-1200] CC</option>
+<option>[1201-1400] CC</option>
+<option>[1401-1600] CC</option>
+<option>[1601-1800] CC</option>
+<option>[1801-2000] CC</option>
+<option>[2001-2500] CC</option>
+<option>ELEKTRİKLİ ARAÇ</option>
+</select>
+
+<input id="renk" type="text" placeholder="RENK">
+<input id="km" type="text" placeholder="KİLOMETRE">
+<input id="sasi" type="text" placeholder="ŞASİ NO">
+<input id="motorNo" type="text" placeholder="MOTOR NO">
+
+</div>
+</section>
+
+<!-- ORTA -->
+<section class="middle-area">
+
+<h3><i class="fa-solid fa-file"></i> AÇIKLAMA</h3>
+
+<textarea id="aciklama"></textarea>
+
+<div class="date-box">
+<p>TARİH / SAAT</p>
+<input type="text" id="dateTime">
+</div>
+
+<button id="pdfBtn">
+<i class="fa-solid fa-file-pdf"></i> PDF RAPOR OLUŞTUR
+</button>
+
+</section>
+
+<!-- SAĞ -->
+<section class="diagram-area">
+
+<h3><i class="fa-solid fa-car-side"></i> ARAÇ ŞEMASI</h3>
+
+<div class="svg-car">
+
+<svg viewBox="0 0 500 900">
+
+<text x="250" y="35" text-anchor="middle"
+fill="#d4a017" font-size="28" font-weight="bold">
+ÖN
+</text>
+
+<!-- KAPUT -->
+<path class="part" id="kaput"
+d="M170 60 Q250 10 330 60 L350 170 Q250 210 150 170 Z"/>
+
+<!-- ÖN CAM -->
+<path fill="#a5f3fc" stroke="white" stroke-width="4"
+d="M185 190 Q250 160 315 190 L300 285 Q250 315 200 285 Z"/>
+
+<!-- TAVAN -->
+<path class="part" id="tavan"
+d="M180 310 Q250 270 320 310 L320 520 Q250 570 180 520 Z"/>
+
+<!-- ARKA CAM -->
+<path fill="#a5f3fc" stroke="white" stroke-width="4"
+d="M195 535 Q250 510 305 535 L295 620 Q250 645 205 620 Z"/>
+
+<!-- BAGAJ -->
+<path class="part" id="bagaj"
+d="M170 650 Q250 710 330 650 L345 785 Q250 835 155 785 Z"/>
+
+<!-- SOL ÖN ÇAMURLUK -->
+<path class="part" id="sol-on-camurluk"
+d="M85 155 Q125 120 155 160 L150 260 Q110 290 70 250 Z"/>
+
+<!-- SAĞ ÖN ÇAMURLUK -->
+<path class="part" id="sag-on-camurluk"
+d="M345 160 Q380 120 420 155 L435 250 Q395 290 350 260 Z"/>
+
+<!-- SOL ARKA ÇAMURLUK -->
+<path class="part" id="sol-arka-camurluk"
+d="M70 640 Q110 605 150 635 L155 735 Q115 775 75 740 Z"/>
+
+<!-- SAĞ ARKA ÇAMURLUK -->
+<path class="part" id="sag-arka-camurluk"
+d="M350 635 Q390 605 430 640 L425 740 Q385 775 345 735 Z"/>
+
+<!-- SOL ÖN KAPI -->
+<path class="part" id="sol-on-kapi"
+d="M45 300 Q100 250 155 300 L150 430 Q100 470 45 430 Z"/>
+
+<!-- SOL ARKA KAPI -->
+<path class="part rear-door" id="sol-arka-kapi"
+d="M45 455 Q100 420 155 455 L150 585 Q100 630 45 595 Z"/>
+
+<!-- SAĞ ÖN KAPI -->
+<path class="part" id="sag-on-kapi"
+d="M345 300 Q400 250 455 300 L455 430 Q400 470 345 430 Z"/>
+
+<!-- SAĞ ARKA KAPI -->
+<path class="part rear-door" id="sag-arka-kapi"
+d="M345 455 Q400 420 455 455 L455 595 Q400 630 345 585 Z"/>
+
+</svg>
+
+</div>
+<div class="legend">
+    <div><span class="green"></span> ORİJİNAL</div>
+    <div><span class="yellow"></span> LOKAL BOYALI</div>
+    <div><span class="blue"></span> BOYALI</div>
+    <div><span class="red"></span> DEĞİŞEN</div>
+    <div><span class="gray"></span> YOK</div>
+</div>
+
+
+</section>
+
+</main>
+
+<section class="gallery">
+    <h3>
+        <i class="fa-solid fa-camera"></i>
+        İŞ YERİMİZDEN GÖRÜNTÜLER
+    </h3>
+
+    <div class="gallery-grid">
+
+        <a href="images/place1.jpg" target="_blank">
+            <img src="images/place1.jpg">
+        </a>
+
+        <a href="images/place2.jpg" target="_blank">
+            <img src="images/place2.jpg">
+        </a>
+
+    </div>
+</section>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
